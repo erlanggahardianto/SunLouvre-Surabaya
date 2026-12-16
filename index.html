@@ -91,7 +91,9 @@ table.mx-t{border-collapse:separate;border-spacing:0;font-size:12.5px;font-varia
 #gate .gsub{margin:0 0 6px;color:#5d6b7c;font-size:13px}
 .err{color:var(--red);min-height:18px;font-size:13px;margin-top:8px}
 .top img.tl{height:34px;width:auto;display:block}
+#sheet .logo{position:static;height:auto}#sheet .logo svg{display:block;width:100%;height:auto}
 @media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
  @page{size:A4;margin:8mm}
  body{background:#fff none!important}
  main,.panel,.split,.prevwrap{display:block!important;padding:0!important;border:0!important;background:none!important;overflow:visible!important}
@@ -331,7 +333,7 @@ function render(){
   }).join("");
   const kons = (S.kons||"").split("\n").filter(Boolean).map(x=>`<li>${esc(x)}</li>`).join("");
   $("#sheet").innerHTML = `
-  <div class="hd"><div class="logo"><div class="bar"></div><div class="t">Sun Louvre</div><div class="s">Versatile Shades</div></div>
+  <div class="hd"><div class="logo"><svg viewBox="0 0 560 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sun Louvre - Versatile Shades"><rect x="0" y="36" width="64" height="20" fill="#0b3a6e"/><text x="76" y="52" textLength="215" lengthAdjust="spacingAndGlyphs" font-family="Brush Script MT,Segoe Script,cursive" font-style="italic" font-weight="700" font-size="46" fill="#e0313b">Sun Louvre</text><rect x="300" y="36" width="260" height="20" fill="#0b3a6e"/><text x="312" y="51" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">Versatile Shades</text></svg></div>
    <div class="addr">Ruko Plasa Segi 8 Kav. A - 857<br>Jl. Raya Darmo Permai III - Surabaya<br>T. (031) 7313333&nbsp; F. (031) 7340101<div class="c">DASSA AGRAPANA . CV</div><div style="font-size:7px;color:#7a8190">ALUMINIUM WORK &amp; CONTRAKTOR</div></div></div>
   <h1>PENAWARAN HARGA</h1>
   <div class="meta">Surabaya, ${S.tgl?tglID(S.tgl):""}<br>No : ${esc(S.no)}${S.alt?`<br>${esc(S.alt)}`:""}</div>
