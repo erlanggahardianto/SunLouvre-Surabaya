@@ -204,7 +204,7 @@ const store = {get(k){try{return sessionStorage.getItem(k)}catch(e){return null}
 const ls = {get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 
 /* ===== Log ke Google Sheet (lihat README) ===== */
-const LOG_URL = "ISI_URL_APPS_SCRIPT";
+const LOG_URL = "https://script.google.com/macros/s/AKfycbztTi29HmzFtrQPsU43Xt1w_gN_Cn4ze1kFShVgU4ummAzXofhuMeCBM6npCWhROo-szQ/exec";
 const LOG_TOKEN = "sl-9e96ada848b43f53";
 function readQ(){ try{ return JSON.parse(ls.get("sl_logq")||"[]"); }catch(e){ return []; } }
 async function flushLog(){
